@@ -19,7 +19,7 @@ Lična zbirka recepata na srpskom. Svaki recept ima sastojke, jasne korake i pro
 | [Listići](recepti/hleb-i-peciva/listici.md) | Hleb i peciva | 1 kg brašna | oko 1 h prema belešci | Za probu |
 | [Domaće kobasice, tri varijante](recepti/glavna-jela/kobasice.md) | Glavna jela | Varijante za 4 kg, 4,4 kg i 10 kg mesa | Nije navedeno | Nepotpuno |
 | [Lovačke teleće šnicle sa pireom](recepti/glavna-jela/lovacke-snicle.md) | Glavna jela | 1 kg telećih šnicli | 15 do 20 min odmaranja, prženje i 45 min krčkanja | Za probu |
-| [Posni pasulj prebranac za slavu](recepti/glavna-jela/posni-pasulj-prebranac.md) | Glavna jela | 1 kg suvog pasulja | Potapanje preko noći, kuvanje pasulja, 1 do 2 h krčkanja i 20 min u rerni | Za probu |
+| [Posni pasulj prebranac za slavu](recepti/glavna-jela/posni-pasulj-prebranac.md) | Glavna jela | 1 kg suvog pasulja | Potapanje preko noći, kuvanje pasulja, 20 do 30 min krčkanja s lukom i najmanje 1 h u rerni | Za probu |
 | [Riblja čorba za slavu](recepti/supe-i-corbe/riblja-corba-za-slavu.md) | Supe i čorbe | Količina ribe nije navedena | Nije navedeno | Za probu |
 | [Juneći repovi](recepti/glavna-jela/juneci-repovi.md) | Glavna jela | Količina junećih repova nije navedena | Nedostaje postupak | Nepotpuno |
 | [Domaće kore za pitu](recepti/hleb-i-peciva/kore-za-pitu.md) | Hleb i peciva | 3 jufke za veliku pitu | 10 do 15 min prvog odmaranja, zatim 1 do 2 h ili preko noći | Za probu |
