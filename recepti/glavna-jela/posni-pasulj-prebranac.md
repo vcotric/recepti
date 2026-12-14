@@ -5,42 +5,45 @@
 | Autor | Vlada |
 | Kategorija | Glavna jela |
 | Količina | 1 kg suvog pasulja |
-| Ukupno vreme | Potapanje preko noći, kuvanje pasulja, 1 do 2 h krčkanja i 20 min u rerni |
-| Status | Za probu (proba nije potvrđena u razgovoru) |
+| Ukupno vreme | Potapanje preko noći, kuvanje pasulja, 20 do 30 min krčkanja s lukom i najmanje 1 h u rerni |
+| Status | Za probu |
 
 ## Sastojci
 
-| Sastojak | Količina |
-|---|---|
-| Pasulj | 1 kg |
-| Crni luk i praziluk | Najmanje 1 kg ukupno, odnos nije naveden |
-| Mlevena / aleva paprika | Po ukusu |
-| Biber, biber u zrnu, lovor, so | Po ukusu |
-| Kocka za supu | 1, za posnu verziju povrtna |
-| Tikvica | 1 |
-| Šargarepa | 1 |
-| Celer | 1 komad |
-| Suvo povrće | Količina nije navedena |
-| Suvi vrganj | Količina nije navedena |
-| Ulje | Za prženje, količina nije navedena |
-| Tucana ljuta paprika | Po ukusu |
-| Ajvar | Za završetak, količina nije navedena |
-| Voda | Za potapanje i kuvanje |
+| Sastojak | Količina | Napomena |
+|---|---|---|
+| Suvi pasulj | 1 kg | Potopiti preko noći |
+| Voda | Po potrebi | Sačuvati vodu od poslednjeg kuvanja |
+| Biber u zrnu i lovorov list | Po ukusu | Za kuvanje pasulja |
+| Crni luk i praziluk | Najmanje 1 kg ukupno | Može više vrsta crnog luka |
+| Ulje | Po potrebi | Za dinstanje luka |
+| So i mleveni biber | Po ukusu | So dodati odmah, biber pred kraj dinstanja |
+| Mlevena aleva paprika | 2 do 3 supene kašike | Kratko propržiti s lukom |
+| Beli luk | Malo | Sitno iseckati |
+| Posna povrtna kocka za supu | 1 | |
+| Suvo povrće ili Vegeta | Po ukusu | |
+| Suvi vrganj | 1 kašičica | |
+| Tucana ljuta paprika | Malo | Za posipanje |
+| Ajvar | Par kašika | Rasporediti po površini pre pečenja |
 
 ## Priprema
 
-1. Operi pasulj i potopi preko noći. Sutradan ga prokuvaj u novoj vodi, prosipaj tu vodu i ponovo nalij svežu.
-2. Dodaj biber u zrnu i lovor. Kuvaj na laganoj vatri dok ne omekša, ali da se ne raskuva. Sačuvaj vodu od kuvanja.
-3. Naseckaj luk i praziluk i prži na ulju da porumene. Dodaj alevu papriku, malo vode od pasulja, suvo povrće i narendanu šargarepu, tikvicu i celer. Prodinstaj da luk omekša.
-4. Prema Vladinoj belešci, gotovu masu sa lukom malo izblendaj da bude kompaktnija.
-5. U veliku šerpu slaži red luka, pa red pasulja. Preko pasulja stavi malo tucane ljute paprike i začini.
-6. Podlij vodom od kuvanja taman da pasulj ogrezne. Kuvaj na minimumu, uz minimalno ključanje, 1 do 2 sata.
-7. Prebaci u vatrostalnu posudu, dodaj ajvar i zaljuti po ukusu. Zapeci u vreloj rerni oko 20 minuta.
+1. **Uveče** operi pasulj, nalij ga vodom i ostavi da se natapa preko noći.
+2. **Sutradan** ocedi pasulj i prokuvaj ga u svežoj vodi. Tu vodu prospi i ponovo nalij svežu.
+3. Dodaj biber u zrnu i lovorov list. Kuvaj na laganoj vatri dok pasulj ne omekša, ali pazi da se ne raskuva. Ocedi ga i **sačuvaj vodu od kuvanja** za podlivanje.
+4. Iseci crni luk na rezance, a praziluk na kolutove. Stavi ih na ulje i odmah posoli. Dinstaj dok luk ne omekša i porumeni, ali pazi da se ne pretvori u kašu. Pred kraj dodaj mleveni biber.
+5. Dodaj alevu papriku i malo sitno seckanog belog luka. Kratko proprži, pa dodaj oceđeni pasulj, suvo povrće ili Vegetu, povrtnu kocku i suvi vrganj. Po potrebi podlij s malo vode od kuvanja. Krčkaj sve zajedno na laganoj vatri **20 do 30 minuta**.
+6. Zagrej rernu na **220 °C**. Prespi pasulj u vatrostalnu posudu, pospi ga s malo tucane ljute paprike i rasporedi preko njega par kašika ajvara. Podlij vodom od kuvanja taman toliko da pasulj ogrezne.
+7. Peci **najmanje 1 sat na 220 °C**, dok se na površini ne uhvati korica. **Ne mešaj pasulj tokom pečenja.**
 
-## Za dopunu
+## Trikovi
 
-- Temperatura rerne i trenutak dodavanja kocke za supu i suvog vrganja nisu navedeni.
-- Suvo povrće je u originalu pomenuto više puta; navedeno je kao jedan sastojak bez izmišljanja dodatne količine.
+- Ako je šerpa premala za sav luk, izdinstaj ga u dve ture da ravnomerno porumeni.
+- Ako koristiš i kocku i Vegetu, luk u početku posoli samo malo. Probaj pasulj pre pečenja i dosoli po potrebi.
+
+## Varijacije
+
+U starijoj verziji recepta uz luk se dinstaju i narendana šargarepa, tikvica i celer. Ta smesa se kratko izblenda da bude kompaktnija.
 
 ## Beleške posle kuvanja
 
@@ -50,4 +53,4 @@
 
 ## Izvor
 
-Vlada: recept dostavljen 6. oktobra 2026. Jezik i format su sređeni; nejasnoće i dopune označene su u tekstu.
+Vladin lični recept za slavu, zapisan 6. oktobra 2026. i ažuriran 14. decembra 2026.
