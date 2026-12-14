@@ -13,6 +13,7 @@ Lična zbirka recepata na srpskom. Svaki recept ima sastojke, jasne korake i pro
 | [Raženi hleb, Alnatura / RUF](recepti/hleb-i-peciva/razeni-hleb.md) | Hleb i peciva | 500 g brašna | Dizanje 2 do 3 h, pečenje i hlađenje | Za probu |
 | [Pihtije, Momčilo Miljić](recepti/predjela/pihtije.md) | Predjela | Za dopunu | Kuvanje 40 min, plus priprema i hlađenja | Za probu |
 | [Slavski kolač / pogača](recepti/hleb-i-peciva/slavski-kolac-pogaca.md) | Hleb i peciva | 700 g brašna | oko 75 do 90 min, plus priprema i hlađenje | Za probu |
+| [Posni slavski kolač](recepti/hleb-i-peciva/posni-slavski-kolac.md) | Hleb i peciva | 700 g brašna | oko 2 h 35 min do 3 h 30 min, plus hlađenje | Za probu |
 | [Krem supa od bundeve](recepti/supe-i-corbe/krem-supa-od-bundeve.md) | Supe i čorbe | oko 1,2 kg bundeve | Zavisi od pripreme i blendanja | Za probu |
 | [Hobotnica sa krompirom](recepti/glavna-jela/hobotnica-sa-krompirom.md) | Glavna jela | 1,5 kg hobotnice + 2 kg krompira | oko 100 min, plus priprema | Za probu |
 | [Listići](recepti/hleb-i-peciva/listici.md) | Hleb i peciva | 1 kg brašna | oko 1 h prema belešci | Za probu |
